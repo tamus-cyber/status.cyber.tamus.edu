@@ -40,19 +40,20 @@
     "url": "$DUO_FEDRAMP_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "duo-fedramp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.81%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.97%",
-    "time": 788,
-    "timeDay": 632,
-    "timeWeek": 688,
-    "timeMonth": 763,
-    "timeYear": 788,
+    "time": 771,
+    "timeDay": 347,
+    "timeWeek": 625,
+    "timeMonth": 741,
+    "timeYear": 771,
     "dailyMinutesDown": {
-      "2026-12-15": 19
+      "2026-12-15": 19,
+      "2026-12-22": 0
     }
   },
   {

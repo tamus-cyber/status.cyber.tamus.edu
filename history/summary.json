@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 466,
-    "timeDay": 577,
-    "timeWeek": 365,
-    "timeMonth": 469,
-    "timeYear": 466,
+    "time": 465,
+    "timeDay": 378,
+    "timeWeek": 338,
+    "timeMonth": 475,
+    "timeYear": 465,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 467,
-    "timeDay": 522,
-    "timeWeek": 368,
-    "timeMonth": 465,
-    "timeYear": 467,
+    "time": 466,
+    "timeDay": 381,
+    "timeWeek": 332,
+    "timeMonth": 471,
+    "timeYear": 466,
     "dailyMinutesDown": {}
   },
   {
@@ -41,19 +41,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "duo-fedramp",
     "status": "up",
-    "uptime": "99.95%",
-    "uptimeDay": "99.19%",
-    "uptimeWeek": "99.70%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.95%",
+    "uptime": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "99.97%",
     "time": 767,
-    "timeDay": 419,
-    "timeWeek": 620,
-    "timeMonth": 736,
+    "timeDay": 466,
+    "timeWeek": 659,
+    "timeMonth": 730,
     "timeYear": 767,
     "dailyMinutesDown": {
-      "2026-12-15": 19,
-      "2026-12-22": 12
+      "2026-12-15": 19
     }
   },
   {
@@ -68,8 +67,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 164,
-    "timeDay": 188,
-    "timeWeek": 168,
+    "timeDay": 128,
+    "timeWeek": 164,
     "timeMonth": 156,
     "timeYear": 164,
     "dailyMinutesDown": {}
@@ -85,11 +84,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 355,
-    "timeDay": 271,
-    "timeWeek": 241,
+    "time": 354,
+    "timeDay": 243,
+    "timeWeek": 253,
     "timeMonth": 249,
-    "timeYear": 355,
+    "timeYear": 354,
     "dailyMinutesDown": {}
   },
   {
@@ -104,9 +103,9 @@
     "uptimeMonth": "99.09%",
     "uptimeYear": "99.76%",
     "time": 279,
-    "timeDay": 181,
-    "timeWeek": 227,
-    "timeMonth": 251,
+    "timeDay": 213,
+    "timeWeek": 226,
+    "timeMonth": 248,
     "timeYear": 279,
     "dailyMinutesDown": {
       "2026-11-26": 400
